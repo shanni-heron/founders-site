@@ -1,0 +1,73 @@
+import headlineArt from './assets/drawn/headline.svg'
+import chartArt from './assets/drawn/chart.svg'
+import divider1 from './assets/drawn/divider-1.svg'
+import divider2 from './assets/drawn/divider-2.svg'
+import isThisYou from './assets/drawn/is-this-you.svg'
+import ctaArt from './assets/drawn/cta.svg'
+import whatNextArt from './assets/drawn/what-next.svg'
+import brandUnderline from './assets/drawn/kanaf-underline.svg'
+import { Checklist } from './components/Checklist'
+import { headline, launch, focus, whatNext, EXPRESS_INTEREST_URL } from './content'
+
+export default function App() {
+  return (
+    <div className="gutter mx-auto max-w-[1280px] pb-20 pt-6 md:pb-28 md:pt-8">
+      <header className="md:pl-6">
+        <p className="relative inline-block font-mono text-[13px] font-medium uppercase tracking-[0.28em] md:text-sm">
+          <span className="relative">
+            Kanaf
+            <img src={brandUnderline} alt="" aria-hidden="true" className="absolute -bottom-2 left-[-4px] w-[calc(100%+8px)]" />
+          </span>
+          <span className="mx-3" aria-hidden="true">·</span>
+          By Heron
+        </p>
+      </header>
+
+      <section className="mt-8 grid items-center gap-10 md:mt-6 lg:grid-cols-[1.25fr_1fr] lg:gap-6">
+        <h1 className="min-w-0">
+          <span className="sr-only">{headline}</span>
+          <img src={headlineArt} alt="" aria-hidden="true" width={727} height={288} className="h-auto w-full max-w-[760px]" />
+        </h1>
+        <img
+          src={chartArt}
+          width={580}
+          height={326}
+          className="mx-auto h-auto w-full max-w-[560px] lg:mt-[-8px]"
+          alt="Hand-drawn chart of goodness over time: a slow rise until today, then a widening range of possible futures."
+        />
+      </section>
+
+      <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-8 w-[min(355px,70%)] md:mt-4" />
+
+      <section className="mx-auto mt-6 max-w-[1000px] text-center">
+        <p className="text-[clamp(1.35rem,2.4vw,2rem)] font-bold leading-[1.3] [text-wrap:balance]">
+          {launch.before}
+          <span className="marker">{launch.name}</span>
+          {launch.after}
+        </p>
+        <p className="mx-auto mt-4 max-w-[860px] text-ink-soft [text-wrap:balance]">{focus}</p>
+      </section>
+
+      <img src={divider2} alt="" aria-hidden="true" className="mx-auto mt-8 w-[min(490px,85%)]" />
+
+      <section aria-labelledby="is-this-you" className="mt-8">
+        <h2 id="is-this-you" className="flex justify-center">
+          <span className="sr-only">Is this you?</span>
+          <img src={isThisYou} alt="" aria-hidden="true" width={400} height={70} className="h-auto w-[min(400px,90%)]" />
+        </h2>
+        <Checklist />
+      </section>
+
+      <section className="mt-12 flex flex-col items-center md:mt-14">
+        <a href={EXPRESS_INTEREST_URL} className="cta-link block w-[min(655px,100%)]" aria-label="Express your interest">
+          <img src={ctaArt} alt="" aria-hidden="true" width={655} height={105} className="h-auto w-full" />
+        </a>
+        <h2 className="mt-4">
+          <span className="sr-only">What happens next?</span>
+          <img src={whatNextArt} alt="" aria-hidden="true" width={315} height={52} className="h-auto w-[min(315px,80vw)]" />
+        </h2>
+        <p className="mt-1 text-center">{whatNext}</p>
+      </section>
+    </div>
+  )
+}

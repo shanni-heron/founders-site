@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-paper font-serif text-ink antialiased;
+    /* faint paper grain */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    font-size: 18px;
+    line-height: 1.55;
+  }
+  @media (min-width: 768px) { body { font-size: 20px; } }
+}
+
+@layer components {
+  .gutter {
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+  @media (min-width: 768px) { .gutter { padding-left: 48px; padding-right: 48px; } }
+  /* marker highlight, drawn shape stretched behind the word */
+  .marker {
+    background: url('./assets/drawn/kanaf-hl.svg') center / 100% 100% no-repeat;
+    padding: 0 0.12em;
+    margin: 0 -0.04em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+}
+
+.cta-link img { transition: transform 250ms ease; }
+.cta-link:hover img { transform: translateY(-2px) rotate(-0.6deg); }
+.cta-link:focus-visible { outline: 3px solid #1f1e1c; outline-offset: 6px; border-radius: 8px; }
+
+.check-path { stroke-dasharray: 60; stroke-dashoffset: 60; }
+input:checked + .box .check-path { stroke-dashoffset: 0; transition: stroke-dashoffset 300ms ease-out; }
+input:focus-visible + .box { outline: 2px solid #1f1e1c; outline-offset: 3px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .cta-link img, input:checked + .box .check-path { transition: none; }
+}
