@@ -7,8 +7,8 @@ export default {
         paper: '#faf5ec',
         ink: '#1f1e1c',
         'ink-soft': '#3a3833',
-        lime: '#e2f56b',
-        leaf: '#9cc33a',
+        lime: '#d9bbf7', // was lime green; site is now purple-only
+        leaf: '#8f5fe0',
         lilac: '#d9bbf7',
       },
       fontFamily: {

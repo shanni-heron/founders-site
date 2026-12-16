@@ -3,11 +3,12 @@ import chartArt from './assets/drawn/chart.svg'
 import divider1 from './assets/drawn/divider-1.svg'
 import divider2 from './assets/drawn/divider-2.svg'
 import isThisYou from './assets/drawn/is-this-you.svg'
-import ctaArt from './assets/drawn/cta.svg'
+import ctaWide from './assets/drawn/cta-wide.svg'
+import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
 import { Checklist } from './components/Checklist'
-import { headline, launch, focus, whatNext, EXPRESS_INTEREST_URL } from './content'
+import { headline, launch, focus, whatNext, EXPRESS_INTEREST_URL, HERON_URL } from './content'
 
 export default function App() {
   return (
@@ -15,18 +16,18 @@ export default function App() {
       <header className="md:pl-6">
         <p className="relative inline-block font-mono text-[13px] font-medium uppercase tracking-[0.28em] md:text-sm">
           <span className="relative">
-            Kanaf
-            <img src={brandUnderline} alt="" aria-hidden="true" className="absolute -bottom-2 left-[-4px] w-[calc(100%+8px)]" />
+            Wingspan
+            <img src={brandUnderline} alt="" aria-hidden="true" className="absolute -bottom-2 left-[-4px] h-[9px] w-[calc(100%+8px)]" />
           </span>
           <span className="mx-3" aria-hidden="true">·</span>
-          By Heron
+          <a href={HERON_URL} className="heron-link">By Heron</a>
         </p>
       </header>
 
       <section className="mt-8 grid items-center gap-10 md:mt-6 lg:grid-cols-[1.25fr_1fr] lg:gap-6">
         <h1 className="min-w-0">
           <span className="sr-only">{headline}</span>
-          <img src={headlineArt} alt="" aria-hidden="true" width={727} height={288} className="h-auto w-full max-w-[760px]" />
+          <img src={headlineArt} alt="" aria-hidden="true" width={681} height={288} className="h-auto w-full max-w-[760px]" />
         </h1>
         <img
           src={chartArt}
@@ -53,14 +54,15 @@ export default function App() {
       <section aria-labelledby="is-this-you" className="mt-8">
         <h2 id="is-this-you" className="flex justify-center">
           <span className="sr-only">Is this you?</span>
-          <img src={isThisYou} alt="" aria-hidden="true" width={400} height={70} className="h-auto w-[min(400px,90%)]" />
+          <img src={isThisYou} alt="" aria-hidden="true" width={298} height={70} className="h-auto w-[min(330px,80%)]" />
         </h2>
         <Checklist />
       </section>
 
       <section className="mt-12 flex flex-col items-center md:mt-14">
-        <a href={EXPRESS_INTEREST_URL} className="cta-link block w-[min(655px,100%)]" aria-label="Express your interest">
-          <img src={ctaArt} alt="" aria-hidden="true" width={655} height={105} className="h-auto w-full" />
+        <a href={EXPRESS_INTEREST_URL} className="cta-link block w-[min(820px,100%)]" aria-label="Get notified when applications open">
+          <img src={ctaWide} alt="" aria-hidden="true" width={909} height={101} className="hidden h-auto w-full md:block" />
+          <img src={ctaStack} alt="" aria-hidden="true" width={506} height={145} className="mx-auto h-auto w-[min(440px,100%)] md:hidden" />
         </a>
         <h2 className="mt-4">
           <span className="sr-only">What happens next?</span>

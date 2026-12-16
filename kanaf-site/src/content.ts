@@ -1,14 +1,17 @@
-// Editable copy. Hand-lettered parts (headline, "Is this you?", button, "What happens next?")
+// Editable copy. Hand-lettered parts (headline, "Is this you?", the "Get notified when applications open" button, "What happens next?")
 // are drawings in src/assets/drawn/ — changing their words means redrawing them.
 
-/** Where "Express your interest" leads. Replace '#' with the form URL. */
-export const EXPRESS_INTEREST_URL = '#'
+/** Where "Get notified when applications open" leads. */
+export const EXPRESS_INTEREST_URL = 'https://avolqh.s.gy/AP'
+
+/** Heron's main site, linked from "By Heron". */
+export const HERON_URL = 'https://heronsec.ai'
 
 export const headline = 'The most important frontier AI safety organizations need to be founded today.'
 
 export const launch = {
   before: 'Heron is launching ',
-  name: 'Kanaf,',
+  name: 'Wingspan,',
   after: ' a full-time program for senior Israeli founders who want to build ventures that solve the biggest problems in frontier AI safety.',
 }
 
