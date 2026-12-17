@@ -34,6 +34,10 @@ a.heron-link { text-decoration: underline; text-decoration-color: #7c4ddd; text-
 a.heron-link:hover { color: #5a2fc0; }
 a.heron-link:focus-visible { outline: 2px solid #1f1e1c; outline-offset: 4px; border-radius: 3px; }
 
+/* newspaper-style caption under the chart */
+.chart-caption { font-size: 14px; line-height: 1.45; font-style: italic; color: #5a5650; }
+@media (min-width: 768px) { .chart-caption { font-size: 15px; } }
+
 /* placeholders still to be filled in */
 .ph { background: #ffe3f1; border-bottom: 2px dashed #ec4899; padding: 0 0.15em; border-radius: 2px; }
 

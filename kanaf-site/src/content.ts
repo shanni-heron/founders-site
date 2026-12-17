@@ -20,7 +20,7 @@ export const focus =
 
 /** Under the chart. */
 export const gapNote =
-  'AI systems are getting more powerful every few months. The tools to secure, test and control them aren’t keeping up, and very few companies are working on that gap.'
+  'AI systems are scaling fast. The tools to secure, test and control them aren’t keeping up, and very few companies are working on that gap.'
 
 // Text in [square brackets] is a placeholder still to be filled in; the page shows it highlighted.
 
@@ -47,7 +47,8 @@ export const youGet = [
   'A small cohort of [N] founders',
 ]
 
-export const behind = '[Two lines on Heron, plus team, advisor and backer names with photos or logos]'
+export const behind =
+  'Heron is a Tel Aviv–based not-for-profit helping elite cybersecurity professionals become the people who secure the world’s most advanced AI systems. It runs an international fellowship, the Deep Dives seminar, hackathons and meetups, and connects people to grants and jobs.'
 
 export const timeline = [
   { label: 'Applications open', when: '[date]' },

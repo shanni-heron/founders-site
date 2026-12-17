@@ -7,7 +7,6 @@ import ctaWide from './assets/drawn/cta-wide.svg'
 import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
-import hBuild from './assets/drawn/h-build.svg'
 import hGet from './assets/drawn/h-get.svg'
 import hBehind from './assets/drawn/h-behind.svg'
 import hTimeline from './assets/drawn/h-timeline.svg'
@@ -16,7 +15,7 @@ import hThis from './assets/drawn/h-this.svg'
 import { Checklist } from './components/Checklist'
 import { Heading } from './components/Heading'
 import { Ph } from './components/Ph'
-import { headline, launch, focus, whatNext, gapNote, couldBuild, differentIdea, notThisThis, youGet, behind, timeline, EXPRESS_INTEREST_URL, HERON_URL } from './content'
+import { headline, launch, focus, whatNext, gapNote, notThisThis, youGet, behind, timeline, EXPRESS_INTEREST_URL, HERON_URL } from './content'
 
 export default function App() {
   return (
@@ -41,7 +40,7 @@ export default function App() {
             className="h-auto w-full"
             alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow labelled “your company” points into the gap."
           />
-          <figcaption className="mx-auto mt-5 max-w-[640px] text-center text-[0.95em] leading-[1.5] text-ink-soft [text-wrap:balance]">{gapNote}</figcaption>
+          <figcaption className="chart-caption mx-auto mt-3 max-w-[520px] text-center [text-wrap:balance]">{gapNote}</figcaption>
         </figure>
       </section>
 
@@ -66,33 +65,18 @@ export default function App() {
 
       <img src={divider2} alt="" aria-hidden="true" className="mx-auto mt-8 w-[min(490px,85%)]" />
 
-      <section aria-labelledby="build" className="mx-auto mt-10 max-w-[860px]">
-        <Heading art={hBuild} text="What you could build" id="build" w={500} />
-        <ul className="bullets mt-7 grid gap-3 md:grid-cols-2 md:gap-x-10">
-          {couldBuild.map((t, i) => <li key={i}><Ph text={t} /></li>)}
-        </ul>
-        <p className="mt-6 text-center font-semibold">{differentIdea}</p>
-      </section>
-
-      <section aria-label="Not this, this" className="mx-auto mt-14 max-w-[960px]">
+      <section aria-label="This, not this" className="mx-auto mt-12 max-w-[960px]">
         <div className="grid grid-cols-2 gap-x-6 md:gap-x-14">
-          <h3 className="flex justify-center"><span className="sr-only">Not this</span><img src={hNotThis} alt="" aria-hidden="true" className="h-auto w-[min(190px,90%)]" /></h3>
           <h3 className="flex justify-center"><span className="sr-only">This</span><img src={hThis} alt="" aria-hidden="true" className="h-auto w-[min(95px,50%)]" /></h3>
+          <h3 className="flex justify-center"><span className="sr-only">Not this</span><img src={hNotThis} alt="" aria-hidden="true" className="h-auto w-[min(190px,90%)]" /></h3>
         </div>
         <ul className="mt-4">
           {notThisThis.map(([no, yes], i) => (
             <li key={i} className="vs-row grid grid-cols-2 gap-x-6 py-4 md:gap-x-14">
-              <span className="not-this">{no}</span>
               <span className="this">{yes}</span>
+              <span className="not-this">{no}</span>
             </li>
           ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="get" className="mx-auto mt-16 max-w-[860px]">
-        <Heading art={hGet} text="What you get" id="get" w={310} />
-        <ul className="bullets mt-7 grid gap-3 md:grid-cols-2 md:gap-x-10">
-          {youGet.map((t, i) => <li key={i}><Ph text={t} /></li>)}
         </ul>
       </section>
 
@@ -106,12 +90,11 @@ export default function App() {
         <Checklist />
       </section>
 
-      <section aria-labelledby="behind" className="mx-auto mt-16 max-w-[860px] text-center">
-        <Heading art={hBehind} text="Who’s behind this" id="behind" w={380} />
-        <p className="mt-6"><Ph text={behind} /></p>
-        <div className="mt-6 flex flex-wrap justify-center gap-4" aria-hidden="true">
-          {[1, 2, 3, 4].map((n) => <span key={n} className="logo-slot">[logo / photo]</span>)}
-        </div>
+      <section aria-labelledby="get" className="mx-auto mt-16 max-w-[860px]">
+        <Heading art={hGet} text="What you get" id="get" w={310} />
+        <ul className="bullets mt-7 grid gap-3 md:grid-cols-2 md:gap-x-10">
+          {youGet.map((t, i) => <li key={i}><Ph text={t} /></li>)}
+        </ul>
       </section>
 
       <section aria-labelledby="timeline" className="mx-auto mt-16 max-w-[900px]">
@@ -137,6 +120,12 @@ export default function App() {
           <img src={whatNextArt} alt="" aria-hidden="true" width={315} height={52} className="h-auto w-[min(315px,80vw)]" />
         </h2>
         <p className="mt-1 text-center">{whatNext}</p>
+      </section>
+
+      <section aria-labelledby="behind" className="mx-auto mt-20 max-w-[760px] text-center">
+        <Heading art={hBehind} text="Who’s behind this" id="behind" w={380} />
+        <p className="mt-6">{behind}</p>
+        <p className="mt-3"><a href={HERON_URL} className="heron-link">heronsec.ai</a></p>
       </section>
     </div>
   )
