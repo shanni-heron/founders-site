@@ -7,6 +7,7 @@ import ctaWide from './assets/drawn/cta-wide.svg'
 import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
+import brushYellow from './assets/drawn/brush-yellow.svg'
 import hGet from './assets/drawn/h-get.svg'
 import hBehind from './assets/drawn/h-behind.svg'
 import hTimeline from './assets/drawn/h-timeline.svg'
@@ -31,8 +32,9 @@ export default function App() {
         </p>
       </header>
 
-      <section className="mt-8 md:mt-10">
-        <figure className="mx-auto w-full max-w-[760px]">
+      <section className="relative mt-8 md:mt-10">
+        <img src={brushYellow} alt="" aria-hidden="true" className="brush-bg" />
+        <figure className="relative mx-auto w-full max-w-[760px]">
           <img
             src={chartArt}
             width={580}
