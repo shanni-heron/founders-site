@@ -7,6 +7,7 @@ import ctaWide from './assets/drawn/cta-wide.svg'
 import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
+import underlineTeal from './assets/drawn/underline-teal.svg'
 import brushYellow from './assets/drawn/brush-yellow.svg'
 import brushYellow2 from './assets/drawn/brush-yellow-2.svg'
 import brushYellow3 from './assets/drawn/brush-yellow-3.svg'
@@ -109,7 +110,7 @@ export default function App() {
             <li key={i}>
               <span className="sr-only">{f.label}: </span>
               <img src={factArt[f.label]} alt="" aria-hidden="true" className="fact-art" />
-              <img src={brandUnderline} alt="" aria-hidden="true" className="fact-line" />
+              <img src={underlineTeal} alt="" aria-hidden="true" className="fact-line" />
               <span className="mt-3 block [text-wrap:balance]"><Ph text={f.value} /></span>
             </li>
           ))}
