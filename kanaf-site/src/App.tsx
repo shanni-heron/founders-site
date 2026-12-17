@@ -116,15 +116,6 @@ export default function App() {
         </ul>
       </section>
 
-      <section aria-labelledby="is-this-you" className="relative mt-16">
-        <img src={brushYellow3} alt="" aria-hidden="true" className="brush-bg" />
-        <h2 id="is-this-you" className="flex justify-center">
-          <span className="sr-only">Are you?</span>
-          <img src={areYou} alt="" aria-hidden="true" width={236} height={70} className="h-auto w-[min(262px,70%)]" />
-        </h2>
-        <Checklist />
-      </section>
-
       <section aria-labelledby="timeline" className="relative mx-auto mt-16 max-w-[900px]">
         <Heading art={hTimeline} text="Timeline" id="timeline" w={190} />
         <ol className="timeline mt-8">
@@ -136,6 +127,15 @@ export default function App() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section aria-labelledby="is-this-you" className="relative mt-16">
+        <img src={brushYellow3} alt="" aria-hidden="true" className="brush-bg" />
+        <h2 id="is-this-you" className="flex justify-center">
+          <span className="sr-only">Are you?</span>
+          <img src={areYou} alt="" aria-hidden="true" width={236} height={70} className="h-auto w-[min(262px,70%)]" />
+        </h2>
+        <Checklist />
       </section>
 
       <section className="mt-16 flex flex-col items-center md:mt-20">
