@@ -92,10 +92,15 @@ export default function App() {
         <Checklist />
       </section>
 
-      <section aria-labelledby="get" className="mx-auto mt-16 max-w-[860px]">
+      <section aria-labelledby="get" className="mx-auto mt-16 max-w-[1000px]">
         <Heading art={hGet} text="What you get" id="get" w={310} />
-        <ul className="bullets mt-7 grid gap-3 md:grid-cols-2 md:gap-x-10">
-          {youGet.map((t, i) => <li key={i}><Ph text={t} /></li>)}
+        <ul className="facts mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {youGet.map((f, i) => (
+            <li key={i}>
+              <span className="fact-label">{f.label}</span>
+              <span className="block"><Ph text={f.value} /></span>
+            </li>
+          ))}
         </ul>
       </section>
 

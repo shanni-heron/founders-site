@@ -20,7 +20,7 @@ export const focus =
 
 /** Under the chart. */
 export const gapNote =
-  'AI systems are scaling fast. The tools to secure, test and control them aren’t keeping up, and very few companies are working on that gap.'
+  '*AI systems are scaling fast. The tools to secure, test and control them aren’t keeping up. Few companies are working on that gap.'
 
 // Text in [square brackets] is a placeholder still to be filled in; the page shows it highlighted.
 
@@ -40,11 +40,14 @@ export const notThisThis: [string, string][] = [
   ['Compliance tooling for AI', 'Verifying where compute goes and what it’s used for'],
 ]
 
+/** "What you get" facts. */
 export const youGet = [
-  '[$X] in [funding / grant / investment on terms Y]',
-  '[N] months full-time, starting March 2027, in [Tel Aviv / hybrid]',
-  'Access to [advisors / AI labs / safety researchers]',
-  'A small cohort of [N] founders',
+  { label: 'Funding', value: '[$X in grant / investment, on terms Y]' },
+  { label: 'Salary', value: 'A salary while you build [amount]' },
+  { label: 'Length', value: '12–14 weeks, full-time, starting March 2027' },
+  { label: 'Cohort', value: '3–5 teams' },
+  { label: 'Location', value: 'Israel-based and on site for full-timers, plus 2 funded trips to San Francisco' },
+  { label: 'Mentors & access', value: 'Mentors, plus access to AI labs and compute' },
 ]
 
 export const behind =
