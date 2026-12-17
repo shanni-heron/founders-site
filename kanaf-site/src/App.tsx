@@ -11,7 +11,7 @@ import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
 import brushYellow2 from './assets/drawn/brush-yellow-2.svg'
 import brushYellow3 from './assets/drawn/brush-yellow-3.svg'
-import hGet from './assets/drawn/h-get.svg'
+import hProgram from './assets/drawn/h-program.svg'
 import lFunding from './assets/drawn/l-funding.svg'
 import lLength from './assets/drawn/l-length.svg'
 import lLocation from './assets/drawn/l-location.svg'
@@ -103,7 +103,7 @@ export default function App() {
       <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-14 w-[min(355px,70%)]" />
 
       <section aria-labelledby="get" className="relative mx-auto mt-10 max-w-[1000px]">
-        <Heading art={hGet} text="What you get" id="get" w={310} />
+        <Heading art={hProgram} text="The program" id="get" w={300} />
         <ul className="facts mt-10 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
           {youGet.map((f, i) => (
             <li key={i}>
