@@ -24,30 +24,31 @@ export default function App() {
         </p>
       </header>
 
-      <section className="mt-8 grid items-center gap-10 md:mt-6 lg:grid-cols-[1.25fr_1fr] lg:gap-6">
-        <h1 className="min-w-0">
+      <section className="mt-10 flex justify-center md:mt-12">
+        <h1 className="w-full max-w-[860px]">
           <span className="sr-only">{headline}</span>
-          <img src={headlineArt} alt="" aria-hidden="true" width={681} height={288} className="h-auto w-full max-w-[760px]" />
+          <img src={headlineArt} alt="" aria-hidden="true" width={681} height={288} className="h-auto w-full" />
         </h1>
-        <img
-          src={chartArt}
-          width={580}
-          height={326}
-          className="mx-auto h-auto w-full max-w-[560px] lg:mt-[-8px]"
-          alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow points into the gap with the note: your work today will help to bridge this gap."
-        />
       </section>
 
-      <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-8 w-[min(355px,70%)] md:mt-4" />
+      <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-10 w-[min(355px,70%)] md:mt-12" />
 
-      <section className="mx-auto mt-6 max-w-[1000px] text-center">
-        <p className="text-[clamp(1.35rem,2.4vw,2rem)] font-bold leading-[1.3] [text-wrap:balance]">
+      <section className="mx-auto mt-10 grid max-w-[1160px] items-center gap-10 md:mt-14 lg:grid-cols-2 lg:gap-20">
+        <p className="text-center text-[clamp(1.35rem,2.4vw,2rem)] font-bold leading-[1.3] [text-wrap:balance] lg:text-left">
           {launch.before}
           <span className="marker">{launch.name}</span>
           {launch.after}
         </p>
-        <p className="mx-auto mt-4 max-w-[860px] text-ink-soft [text-wrap:balance]">{focus}</p>
+        <img
+          src={chartArt}
+          width={580}
+          height={326}
+          className="mx-auto h-auto w-full max-w-[540px]"
+          alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow points into the gap with the note: your work today will help to bridge this gap."
+        />
       </section>
+
+      <p className="mx-auto mt-10 max-w-[860px] text-center text-ink-soft [text-wrap:balance] md:mt-12">{focus}</p>
 
       <img src={divider2} alt="" aria-hidden="true" className="mx-auto mt-8 w-[min(490px,85%)]" />
 
