@@ -58,11 +58,11 @@ a.heron-link:focus-visible { outline: 2px solid #1f1e1c; outline-offset: 4px; bo
   background: url('./assets/drawn/kanaf-underline.svg') center / 100% 100% no-repeat; }
 
 /* Not this / This */
-.vs-row { border-top: 2px solid rgba(124, 77, 221, 0.25); }
-.vs-row:last-child { border-bottom: 2px solid rgba(124, 77, 221, 0.25); }
+.vs-row { border-top: 1px solid rgba(124, 77, 221, 0.22); }
+.vs-row:last-child { border-bottom: 1px solid rgba(124, 77, 221, 0.22); }
 .vs-row { font-size: 0.85em; line-height: 1.45; }
 @media (min-width: 768px) { .vs-row { font-size: 0.95em; } }
-.not-this { color: #6b6760; text-decoration: line-through; text-decoration-color: #ec4899; text-decoration-thickness: 2px; }
+.not-this { color: #6b6760; text-decoration: line-through; text-decoration-color: #ec4899; text-decoration-thickness: 1px; }
 .this { font-weight: 600; }
 
 /* Who's behind: empty slots for logos or photos */
