@@ -9,7 +9,6 @@ import ctaWide from './assets/drawn/cta-wide.svg'
 import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
-import brushYellow from './assets/drawn/brush-yellow.svg'
 import brushYellow2 from './assets/drawn/brush-yellow-2.svg'
 import brushYellow3 from './assets/drawn/brush-yellow-3.svg'
 import hGet from './assets/drawn/h-get.svg'
@@ -104,7 +103,6 @@ export default function App() {
       <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-14 w-[min(355px,70%)]" />
 
       <section aria-labelledby="get" className="relative mx-auto mt-10 max-w-[1000px]">
-        <img src={brushYellow2} alt="" aria-hidden="true" className="brush-bg brush-flip" />
         <Heading art={hGet} text="What you get" id="get" w={310} />
         <ul className="facts mt-10 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
           {youGet.map((f, i) => (
@@ -128,7 +126,6 @@ export default function App() {
       </section>
 
       <section aria-labelledby="timeline" className="relative mx-auto mt-16 max-w-[900px]">
-        <img src={brushYellow} alt="" aria-hidden="true" className="brush-bg" />
         <Heading art={hTimeline} text="Timeline" id="timeline" w={190} />
         <ol className="timeline mt-8">
           {timeline.map((t, i) => (
