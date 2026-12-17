@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import headlineArt from './assets/drawn/headline.svg'
 import chartArt from './assets/drawn/chart.svg'
 import chartAnim from './assets/drawn/chart-anim.svg'
@@ -27,6 +28,7 @@ import { Ph } from './components/Ph'
 import { headline, launch, focus, whatNext, gapNote, notThisThis, youGet, behind, timeline, EXPRESS_INTEREST_URL, HERON_URL } from './content'
 
 export default function App() {
+  const [replay, setReplay] = useState(0)
   return (
     <div className="gutter relative isolate mx-auto max-w-[1280px] pb-20 pt-6 md:pb-28 md:pt-8">
       <header className="md:pl-6">
@@ -43,16 +45,24 @@ export default function App() {
       <section className="relative mt-8 md:mt-10">
         <img src={brushYellow} alt="" aria-hidden="true" className="brush-bg" />
         <figure className="relative mx-auto w-full max-w-[760px]">
-          <picture>
-            <source srcSet={chartArt} media="(prefers-reduced-motion: reduce)" />
-            <img
-              src={chartAnim}
-              width={580}
-              height={326}
-              className="h-auto w-full"
-              alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow labelled “your company” points into the gap."
-            />
-          </picture>
+          <button
+            type="button"
+            className="chart-replay block w-full"
+            onClick={() => setReplay((n) => n + 1)}
+            title="Click to play the chart again"
+            aria-label="Play the chart animation again"
+          >
+            <picture key={replay}>
+              <source srcSet={chartArt} media="(prefers-reduced-motion: reduce)" />
+              <img
+                src={replay ? `${chartAnim}#replay-${replay}` : chartAnim}
+                width={580}
+                height={326}
+                className="h-auto w-full"
+                alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow labelled “your company” points into the gap."
+              />
+            </picture>
+          </button>
           <figcaption className="chart-caption mx-auto mt-3 max-w-[520px] text-center [text-wrap:balance]">{gapNote}</figcaption>
         </figure>
       </section>
