@@ -42,9 +42,8 @@ export default function App() {
         </p>
       </header>
 
-      <section className="relative mt-8 grid items-center gap-10 md:mt-10 lg:grid-cols-[1fr_1.05fr] lg:gap-12">
-        <img src={brushYellow} alt="" aria-hidden="true" className="brush-bg" />
-        <figure className="relative mx-auto w-full max-w-[620px]">
+      <section className="relative mt-8 grid items-center gap-10 md:mt-10 lg:grid-cols-[1.05fr_1fr] lg:gap-12">
+        <figure className="relative mx-auto w-full max-w-[620px] lg:order-2">
           <button
             type="button"
             className="chart-replay block w-full"
@@ -65,7 +64,7 @@ export default function App() {
           </button>
           <figcaption className="chart-caption mx-auto mt-3 max-w-[520px] text-center [text-wrap:balance]">{gapNote}</figcaption>
         </figure>
-        <h1 className="relative mx-auto w-full max-w-[640px]">
+        <h1 className="relative mx-auto w-full max-w-[640px] lg:order-1">
           <span className="sr-only">{headline}</span>
           <img src={headlineArt} alt="" aria-hidden="true" width={681} height={288} className="h-auto w-full" />
         </h1>
@@ -75,7 +74,7 @@ export default function App() {
       <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-10 w-[min(355px,70%)] md:mt-12" />
 
       <section className="relative mx-auto mt-10 max-w-[1000px] text-center md:mt-12">
-        <img src={brushYellow2} alt="" aria-hidden="true" className="brush-bg brush-flip" />
+        <img src={brushYellow2} alt="" aria-hidden="true" className="brush-bg brush-flip brush-low" />
         <p className="text-[clamp(1.35rem,2.4vw,2rem)] font-bold leading-[1.3] [text-wrap:balance]">
           {launch.before}
           <span className="marker">{launch.name}</span>
