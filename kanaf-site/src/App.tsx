@@ -42,9 +42,9 @@ export default function App() {
         </p>
       </header>
 
-      <section className="relative mt-8 md:mt-10">
+      <section className="relative mt-8 grid items-center gap-10 md:mt-10 lg:grid-cols-[1fr_1.05fr] lg:gap-12">
         <img src={brushYellow} alt="" aria-hidden="true" className="brush-bg" />
-        <figure className="relative mx-auto w-full max-w-[760px]">
+        <figure className="relative mx-auto w-full max-w-[620px]">
           <button
             type="button"
             className="chart-replay block w-full"
@@ -65,14 +65,12 @@ export default function App() {
           </button>
           <figcaption className="chart-caption mx-auto mt-3 max-w-[520px] text-center [text-wrap:balance]">{gapNote}</figcaption>
         </figure>
-      </section>
-
-      <section className="mt-14 flex justify-center md:mt-16">
-        <h1 className="w-full max-w-[820px]">
+        <h1 className="relative mx-auto w-full max-w-[640px]">
           <span className="sr-only">{headline}</span>
           <img src={headlineArt} alt="" aria-hidden="true" width={681} height={288} className="h-auto w-full" />
         </h1>
       </section>
+
 
       <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-10 w-[min(355px,70%)] md:mt-12" />
 
@@ -106,16 +104,7 @@ export default function App() {
 
       <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-14 w-[min(355px,70%)]" />
 
-      <section aria-labelledby="is-this-you" className="relative mt-8">
-        <img src={brushYellow3} alt="" aria-hidden="true" className="brush-bg" />
-        <h2 id="is-this-you" className="flex justify-center">
-          <span className="sr-only">Are you?</span>
-          <img src={areYou} alt="" aria-hidden="true" width={236} height={70} className="h-auto w-[min(262px,70%)]" />
-        </h2>
-        <Checklist />
-      </section>
-
-      <section aria-labelledby="get" className="relative mx-auto mt-16 max-w-[1000px]">
+      <section aria-labelledby="get" className="relative mx-auto mt-10 max-w-[1000px]">
         <img src={brushYellow2} alt="" aria-hidden="true" className="brush-bg brush-flip" />
         <Heading art={hGet} text="What you get" id="get" w={310} />
         <ul className="facts mt-10 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
@@ -128,6 +117,15 @@ export default function App() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section aria-labelledby="is-this-you" className="relative mt-16">
+        <img src={brushYellow3} alt="" aria-hidden="true" className="brush-bg" />
+        <h2 id="is-this-you" className="flex justify-center">
+          <span className="sr-only">Are you?</span>
+          <img src={areYou} alt="" aria-hidden="true" width={236} height={70} className="h-auto w-[min(262px,70%)]" />
+        </h2>
+        <Checklist />
       </section>
 
       <section aria-labelledby="timeline" className="relative mx-auto mt-16 max-w-[900px]">
