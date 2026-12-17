@@ -34,6 +34,36 @@ a.heron-link { text-decoration: underline; text-decoration-color: #7c4ddd; text-
 a.heron-link:hover { color: #5a2fc0; }
 a.heron-link:focus-visible { outline: 2px solid #1f1e1c; outline-offset: 4px; border-radius: 3px; }
 
+/* placeholders still to be filled in */
+.ph { background: #ffe3f1; border-bottom: 2px dashed #ec4899; padding: 0 0.15em; border-radius: 2px; }
+
+/* lists with a small hand-drawn pink dash as bullet */
+.bullets li { position: relative; padding-left: 2.1rem; }
+.bullets li::before { content: ''; position: absolute; left: 0; top: 0.72em; width: 1.3rem; height: 0.5rem;
+  background: url('./assets/drawn/kanaf-underline.svg') center / 100% 100% no-repeat; }
+
+/* Not this / This */
+.vs-row { border-top: 2px solid rgba(124, 77, 221, 0.25); }
+.vs-row:last-child { border-bottom: 2px solid rgba(124, 77, 221, 0.25); }
+.vs-row { font-size: 0.85em; line-height: 1.45; }
+@media (min-width: 768px) { .vs-row { font-size: 0.95em; } }
+.not-this { color: #6b6760; text-decoration: line-through; text-decoration-color: #ec4899; text-decoration-thickness: 2px; }
+.this { font-weight: 600; }
+
+/* Who's behind: empty slots for logos or photos */
+.logo-slot { display: grid; place-items: center; width: 140px; height: 80px; border: 2px dashed #c7a6ff; border-radius: 10px; font-size: 0.7em; color: #6b6760; }
+
+/* Timeline: three stops on a violet line, stacked on phones */
+.timeline { display: grid; gap: 1.5rem; position: relative; }
+.timeline li { position: relative; padding-left: 2.2rem; }
+.timeline .dot { position: absolute; left: 0; top: 0.35em; width: 1rem; height: 1rem; border-radius: 50%; background: #c7a6ff; border: 2.5px solid #1f1e1c; }
+@media (min-width: 768px) {
+  .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; text-align: center; }
+  .timeline::before { content: ''; position: absolute; left: 16%; right: 16%; top: calc(0.5rem - 2px); height: 4px; border-radius: 4px; background: #7c4ddd; }
+  .timeline li { padding: 2rem 0 0; }
+  .timeline .dot { left: 50%; top: 0; transform: translateX(-50%); z-index: 1; }
+}
+
 .cta-link img { transition: transform 250ms ease; }
 .cta-link:hover img { transform: translateY(-2px) rotate(-0.6deg); }
 .cta-link { outline: none; }

@@ -7,8 +7,16 @@ import ctaWide from './assets/drawn/cta-wide.svg'
 import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
+import hBuild from './assets/drawn/h-build.svg'
+import hGet from './assets/drawn/h-get.svg'
+import hBehind from './assets/drawn/h-behind.svg'
+import hTimeline from './assets/drawn/h-timeline.svg'
+import hNotThis from './assets/drawn/h-notthis.svg'
+import hThis from './assets/drawn/h-this.svg'
 import { Checklist } from './components/Checklist'
-import { headline, launch, focus, whatNext, EXPRESS_INTEREST_URL, HERON_URL } from './content'
+import { Heading } from './components/Heading'
+import { Ph } from './components/Ph'
+import { headline, launch, focus, whatNext, gapNote, couldBuild, differentIdea, notThisThis, youGet, behind, timeline, EXPRESS_INTEREST_URL, HERON_URL } from './content'
 
 export default function App() {
   return (
@@ -39,18 +47,53 @@ export default function App() {
           <span className="marker">{launch.name}</span>
           {launch.after}
         </p>
-        <img
-          src={chartArt}
-          width={580}
-          height={326}
-          className="mx-auto h-auto w-full max-w-[540px]"
-          alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow points into the gap with the note: your work today will help to bridge this gap."
-        />
+        <figure className="mx-auto w-full max-w-[540px]">
+          <img
+            src={chartArt}
+            width={580}
+            height={326}
+            className="h-auto w-full"
+            alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow points into the gap with the note: your work will help to bridge this gap."
+          />
+          <figcaption className="mt-4 text-[0.9em] leading-[1.5] text-ink-soft">{gapNote}</figcaption>
+        </figure>
       </section>
 
       <p className="mx-auto mt-10 max-w-[860px] text-center text-ink-soft [text-wrap:balance] md:mt-12">{focus}</p>
 
       <img src={divider2} alt="" aria-hidden="true" className="mx-auto mt-8 w-[min(490px,85%)]" />
+
+      <section aria-labelledby="build" className="mx-auto mt-10 max-w-[860px]">
+        <Heading art={hBuild} text="What you could build" id="build" w={500} />
+        <ul className="bullets mt-7 grid gap-3 md:grid-cols-2 md:gap-x-10">
+          {couldBuild.map((t, i) => <li key={i}><Ph text={t} /></li>)}
+        </ul>
+        <p className="mt-6 text-center font-semibold">{differentIdea}</p>
+      </section>
+
+      <section aria-label="Not this, this" className="mx-auto mt-14 max-w-[960px]">
+        <div className="grid grid-cols-2 gap-x-6 md:gap-x-14">
+          <h3 className="flex justify-center"><span className="sr-only">Not this</span><img src={hNotThis} alt="" aria-hidden="true" className="h-auto w-[min(190px,90%)]" /></h3>
+          <h3 className="flex justify-center"><span className="sr-only">This</span><img src={hThis} alt="" aria-hidden="true" className="h-auto w-[min(95px,50%)]" /></h3>
+        </div>
+        <ul className="mt-4">
+          {notThisThis.map(([no, yes], i) => (
+            <li key={i} className="vs-row grid grid-cols-2 gap-x-6 py-4 md:gap-x-14">
+              <span className="not-this">{no}</span>
+              <span className="this">{yes}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="get" className="mx-auto mt-16 max-w-[860px]">
+        <Heading art={hGet} text="What you get" id="get" w={310} />
+        <ul className="bullets mt-7 grid gap-3 md:grid-cols-2 md:gap-x-10">
+          {youGet.map((t, i) => <li key={i}><Ph text={t} /></li>)}
+        </ul>
+      </section>
+
+      <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-14 w-[min(355px,70%)]" />
 
       <section aria-labelledby="is-this-you" className="mt-8">
         <h2 id="is-this-you" className="flex justify-center">
@@ -60,7 +103,28 @@ export default function App() {
         <Checklist />
       </section>
 
-      <section className="mt-12 flex flex-col items-center md:mt-14">
+      <section aria-labelledby="behind" className="mx-auto mt-16 max-w-[860px] text-center">
+        <Heading art={hBehind} text="Who’s behind this" id="behind" w={380} />
+        <p className="mt-6"><Ph text={behind} /></p>
+        <div className="mt-6 flex flex-wrap justify-center gap-4" aria-hidden="true">
+          {[1, 2, 3, 4].map((n) => <span key={n} className="logo-slot">[logo / photo]</span>)}
+        </div>
+      </section>
+
+      <section aria-labelledby="timeline" className="mx-auto mt-16 max-w-[900px]">
+        <Heading art={hTimeline} text="Timeline" id="timeline" w={190} />
+        <ol className="timeline mt-8">
+          {timeline.map((t, i) => (
+            <li key={i}>
+              <span className="dot" aria-hidden="true" />
+              <span className="block font-semibold">{t.label}</span>
+              <span className="block text-ink-soft"><Ph text={t.when} /></span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="mt-16 flex flex-col items-center md:mt-20">
         <a href={EXPRESS_INTEREST_URL} className="cta-link block w-[min(820px,100%)]" aria-label="Get notified when applications open">
           <img src={ctaWide} alt="" aria-hidden="true" width={909} height={101} className="hidden h-auto w-full md:block" />
           <img src={ctaStack} alt="" aria-hidden="true" width={506} height={145} className="mx-auto h-auto w-[min(440px,100%)] md:hidden" />
