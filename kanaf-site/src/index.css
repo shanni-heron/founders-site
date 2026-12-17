@@ -41,7 +41,7 @@ a.heron-link:focus-visible { outline: 2px solid #1f1e1c; outline-offset: 4px; bo
 .brush-flip { transform: translate(-50%, -50%) rotate(10deg) scaleX(-1); }
 
 /* newspaper-style caption under the chart */
-.chart-caption { font-size: 14px; line-height: 1.45; font-style: italic; color: #5a5650; }
+.chart-caption { font-size: 12px; line-height: 1.45; font-style: italic; color: #5a5650; }
 @media (min-width: 768px) { .chart-caption { font-size: 15px; } }
 
 /* "What you get": hand-lettered labels with a pink stroke, no boxes */
