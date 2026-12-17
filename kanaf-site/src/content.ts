@@ -47,7 +47,7 @@ export const youGet = [
   { label: 'Length', value: '12–14 weeks, full-time, starting March 2027' },
   { label: 'Cohort', value: '3–5 teams' },
   { label: 'Location', value: 'Israel-based and on site for full-timers, plus 2 funded trips to San Francisco' },
-  { label: 'Mentors & access', value: 'Mentors, plus access to AI labs and compute' },
+  { label: 'Support', value: 'Mentors, plus access to AI labs and compute' },
 ]
 
 export const behind =

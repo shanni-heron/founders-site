@@ -11,6 +11,13 @@ import brushYellow from './assets/drawn/brush-yellow.svg'
 import brushYellow2 from './assets/drawn/brush-yellow-2.svg'
 import brushYellow3 from './assets/drawn/brush-yellow-3.svg'
 import hGet from './assets/drawn/h-get.svg'
+import lFunding from './assets/drawn/l-funding.svg'
+import lSalary from './assets/drawn/l-salary.svg'
+import lLength from './assets/drawn/l-length.svg'
+import lCohort from './assets/drawn/l-cohort.svg'
+import lLocation from './assets/drawn/l-location.svg'
+import lSupport from './assets/drawn/l-support.svg'
+const factArt: Record<string, string> = { Funding: lFunding, Salary: lSalary, Length: lLength, Cohort: lCohort, Location: lLocation, Support: lSupport }
 import hBehind from './assets/drawn/h-behind.svg'
 import hTimeline from './assets/drawn/h-timeline.svg'
 import hNotThis from './assets/drawn/h-notthis.svg'
@@ -99,11 +106,13 @@ export default function App() {
       <section aria-labelledby="get" className="relative mx-auto mt-16 max-w-[1000px]">
         <img src={brushYellow2} alt="" aria-hidden="true" className="brush-bg brush-flip" />
         <Heading art={hGet} text="What you get" id="get" w={310} />
-        <ul className="facts mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="facts mt-10 grid gap-x-12 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {youGet.map((f, i) => (
             <li key={i}>
-              <span className="fact-label">{f.label}</span>
-              <span className="block"><Ph text={f.value} /></span>
+              <span className="sr-only">{f.label}: </span>
+              <img src={factArt[f.label]} alt="" aria-hidden="true" className="fact-art" />
+              <img src={brandUnderline} alt="" aria-hidden="true" className="fact-line" />
+              <span className="mt-3 block [text-wrap:balance]"><Ph text={f.value} /></span>
             </li>
           ))}
         </ul>
