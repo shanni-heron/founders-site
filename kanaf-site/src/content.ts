@@ -42,10 +42,10 @@ export const notThisThis: [string, string][] = [
 
 /** "What you get" facts. */
 export const youGet = [
-  { label: 'Funding', value: 'A grant / investment + a salary while you build' },
   { label: 'Length', value: '12–14 weeks, full-time, starting March 2027' },
   { label: 'Location', value: 'On site in TLV + 2 funded trips to SF' },
   { label: 'Support', value: 'Mentors, plus access to AI labs and compute' },
+  { label: 'Funding', value: 'A grant / investment + a salary while you build' },
 ]
 
 export const behind =
