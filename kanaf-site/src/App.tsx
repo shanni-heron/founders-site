@@ -34,7 +34,7 @@ export default function App() {
           width={580}
           height={326}
           className="mx-auto h-auto w-full max-w-[560px] lg:mt-[-8px]"
-          alt="Hand-drawn chart of goodness over time: a slow rise until today, then a widening range of possible futures."
+          alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow points into the gap with the note: your work today will help to bridge this gap."
         />
       </section>
 
