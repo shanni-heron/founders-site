@@ -8,6 +8,8 @@ import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
 import brandUnderline from './assets/drawn/kanaf-underline.svg'
 import brushYellow from './assets/drawn/brush-yellow.svg'
+import brushYellow2 from './assets/drawn/brush-yellow-2.svg'
+import brushYellow3 from './assets/drawn/brush-yellow-3.svg'
 import hGet from './assets/drawn/h-get.svg'
 import hBehind from './assets/drawn/h-behind.svg'
 import hTimeline from './assets/drawn/h-timeline.svg'
@@ -20,7 +22,7 @@ import { headline, launch, focus, whatNext, gapNote, notThisThis, youGet, behind
 
 export default function App() {
   return (
-    <div className="gutter mx-auto max-w-[1280px] pb-20 pt-6 md:pb-28 md:pt-8">
+    <div className="gutter relative isolate mx-auto max-w-[1280px] pb-20 pt-6 md:pb-28 md:pt-8">
       <header className="md:pl-6">
         <p className="relative inline-block font-mono text-[13px] font-medium uppercase tracking-[0.28em] md:text-sm">
           <span className="relative">
@@ -55,7 +57,8 @@ export default function App() {
 
       <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-10 w-[min(355px,70%)] md:mt-12" />
 
-      <section className="mx-auto mt-10 max-w-[1000px] text-center md:mt-12">
+      <section className="relative mx-auto mt-10 max-w-[1000px] text-center md:mt-12">
+        <img src={brushYellow2} alt="" aria-hidden="true" className="brush-bg brush-flip" />
         <p className="text-[clamp(1.35rem,2.4vw,2rem)] font-bold leading-[1.3] [text-wrap:balance]">
           {launch.before}
           <span className="marker">{launch.name}</span>
@@ -84,7 +87,8 @@ export default function App() {
 
       <img src={divider1} alt="" aria-hidden="true" className="mx-auto mt-14 w-[min(355px,70%)]" />
 
-      <section aria-labelledby="is-this-you" className="mt-8">
+      <section aria-labelledby="is-this-you" className="relative mt-8">
+        <img src={brushYellow3} alt="" aria-hidden="true" className="brush-bg" />
         <h2 id="is-this-you" className="flex justify-center">
           <span className="sr-only">Is this you?</span>
           <img src={isThisYou} alt="" aria-hidden="true" width={298} height={70} className="h-auto w-[min(330px,80%)]" />
@@ -92,7 +96,8 @@ export default function App() {
         <Checklist />
       </section>
 
-      <section aria-labelledby="get" className="mx-auto mt-16 max-w-[1000px]">
+      <section aria-labelledby="get" className="relative mx-auto mt-16 max-w-[1000px]">
+        <img src={brushYellow2} alt="" aria-hidden="true" className="brush-bg brush-flip" />
         <Heading art={hGet} text="What you get" id="get" w={310} />
         <ul className="facts mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {youGet.map((f, i) => (
@@ -104,7 +109,8 @@ export default function App() {
         </ul>
       </section>
 
-      <section aria-labelledby="timeline" className="mx-auto mt-16 max-w-[900px]">
+      <section aria-labelledby="timeline" className="relative mx-auto mt-16 max-w-[900px]">
+        <img src={brushYellow} alt="" aria-hidden="true" className="brush-bg" />
         <Heading art={hTimeline} text="Timeline" id="timeline" w={190} />
         <ol className="timeline mt-8">
           {timeline.map((t, i) => (
@@ -129,7 +135,8 @@ export default function App() {
         <p className="mt-1 text-center">{whatNext}</p>
       </section>
 
-      <section aria-labelledby="behind" className="mx-auto mt-20 max-w-[760px] text-center">
+      <section aria-labelledby="behind" className="relative mx-auto mt-20 max-w-[760px] text-center">
+        <img src={brushYellow3} alt="" aria-hidden="true" className="brush-bg brush-flip" />
         <Heading art={hBehind} text="Who’s behind this" id="behind" w={380} />
         <p className="mt-6">{behind}</p>
         <p className="mt-3"><a href={HERON_URL} className="heron-link">heronsec.ai</a></p>

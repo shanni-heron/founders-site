@@ -42,8 +42,8 @@ export const notThisThis: [string, string][] = [
 
 /** "What you get" facts. */
 export const youGet = [
-  { label: 'Funding', value: '[$X in grant / investment, on terms Y]' },
-  { label: 'Salary', value: 'A salary while you build [amount]' },
+  { label: 'Funding', value: 'A grant / investment' },
+  { label: 'Salary', value: 'A salary while you build' },
   { label: 'Length', value: '12–14 weeks, full-time, starting March 2027' },
   { label: 'Cohort', value: '3–5 teams' },
   { label: 'Location', value: 'Israel-based and on site for full-timers, plus 2 funded trips to San Francisco' },
@@ -51,11 +51,11 @@ export const youGet = [
 ]
 
 export const behind =
-  'Heron is a Tel Aviv–based not-for-profit helping elite cybersecurity professionals become the people who secure the world’s most advanced AI systems. It runs an international fellowship, the Deep Dives seminar, hackathons and meetups, and connects people to grants and jobs.'
+  'Heron is a Tel Aviv–based not-for-profit helping elite cybersecurity professionals become the people who secure the world’s most advanced AI systems. It runs an international fellowship, a seminar, hackathons and meetups, and connects people to grants and jobs.'
 
 export const timeline = [
-  { label: 'Applications open', when: '[date]' },
-  { label: 'Deadline', when: '[date]' },
+  { label: 'Applications open', when: 'Jan 2027' },
+  { label: 'Deadline', when: 'End of Jan 2027' },
   { label: 'Program starts', when: 'March 2027' },
 ]
 
