@@ -71,7 +71,7 @@ a.heron-link:focus-visible { outline: 2px solid #1f1e1c; outline-offset: 4px; bo
 /* Timeline: three stops on a violet line, stacked on phones */
 .timeline { display: grid; gap: 1.5rem; position: relative; }
 .timeline li { position: relative; padding-left: 2.2rem; }
-.timeline .dot { position: absolute; left: 0; top: 0.35em; width: 1rem; height: 1rem; border-radius: 50%; background: #a6ecd6; border: 2.5px solid #1f1e1c; }
+.timeline .dot { position: absolute; left: 0; top: 0.35em; width: 1rem; height: 1rem; border-radius: 50%; background: #c7a6ff; border: 2.5px solid #1f1e1c; }
 @media (min-width: 768px) {
   .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; text-align: center; }
   .timeline::before { content: ''; position: absolute; left: 16%; right: 16%; top: calc(0.5rem - 2px); height: 4px; border-radius: 4px; background: #7c4ddd; }
