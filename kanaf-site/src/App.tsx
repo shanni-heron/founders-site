@@ -2,7 +2,7 @@ import headlineArt from './assets/drawn/headline.svg'
 import chartArt from './assets/drawn/chart.svg'
 import divider1 from './assets/drawn/divider-1.svg'
 import divider2 from './assets/drawn/divider-2.svg'
-import isThisYou from './assets/drawn/is-this-you.svg'
+import areYou from './assets/drawn/are-you.svg'
 import ctaWide from './assets/drawn/cta-wide.svg'
 import ctaStack from './assets/drawn/cta-stack.svg'
 import whatNextArt from './assets/drawn/what-next.svg'
@@ -95,8 +95,8 @@ export default function App() {
       <section aria-labelledby="is-this-you" className="relative mt-8">
         <img src={brushYellow3} alt="" aria-hidden="true" className="brush-bg" />
         <h2 id="is-this-you" className="flex justify-center">
-          <span className="sr-only">Is this you?</span>
-          <img src={isThisYou} alt="" aria-hidden="true" width={298} height={70} className="h-auto w-[min(330px,80%)]" />
+          <span className="sr-only">Are you?</span>
+          <img src={areYou} alt="" aria-hidden="true" width={236} height={70} className="h-auto w-[min(262px,70%)]" />
         </h2>
         <Checklist />
       </section>

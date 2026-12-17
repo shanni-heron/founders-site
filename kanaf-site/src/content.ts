@@ -1,4 +1,4 @@
-// Editable copy. Hand-lettered parts (headline, chart, section headings, "Is this you?", the "Get notified when applications open" button, "What happens next?")
+// Editable copy. Hand-lettered parts (headline, chart, section headings, "Are you?", the "Get notified when applications open" button, "What happens next?")
 // are drawings in src/assets/drawn/ — changing their words means redrawing them.
 
 /** Where "Get notified when applications open" leads. */
@@ -44,7 +44,7 @@ export const notThisThis: [string, string][] = [
 export const youGet = [
   { label: 'Funding', value: 'A grant / investment + a salary while you build' },
   { label: 'Length', value: '12–14 weeks, full-time, starting March 2027' },
-  { label: 'Location', value: 'On site in Tel Aviv + 2 funded trips to SF' },
+  { label: 'Location', value: 'On site in TLV + 2 funded trips to SF' },
   { label: 'Support', value: 'Mentors, plus access to AI labs and compute' },
 ]
 
