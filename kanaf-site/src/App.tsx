@@ -1,5 +1,6 @@
 import headlineArt from './assets/drawn/headline.svg'
 import chartArt from './assets/drawn/chart.svg'
+import chartAnim from './assets/drawn/chart-anim.svg'
 import divider1 from './assets/drawn/divider-1.svg'
 import divider2 from './assets/drawn/divider-2.svg'
 import areYou from './assets/drawn/are-you.svg'
@@ -42,13 +43,16 @@ export default function App() {
       <section className="relative mt-8 md:mt-10">
         <img src={brushYellow} alt="" aria-hidden="true" className="brush-bg" />
         <figure className="relative mx-auto w-full max-w-[760px]">
-          <img
-            src={chartArt}
-            width={580}
-            height={326}
-            className="h-auto w-full"
-            alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow labelled “your company” points into the gap."
-          />
+          <picture>
+            <source srcSet={chartArt} media="(prefers-reduced-motion: reduce)" />
+            <img
+              src={chartAnim}
+              width={580}
+              height={326}
+              className="h-auto w-full"
+              alt="Hand-drawn chart of how much AI capability does good over time: a slow rise until today, then a widening range of possible futures. A pink arrow labelled “your company” points into the gap."
+            />
+          </picture>
           <figcaption className="chart-caption mx-auto mt-3 max-w-[520px] text-center [text-wrap:balance]">{gapNote}</figcaption>
         </figure>
       </section>
